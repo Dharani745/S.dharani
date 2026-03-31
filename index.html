@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>itz DHARANI website</title>
+    <style>
+        /* CSS Styles for Designing the Website */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Navigation Bar */
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 80%;
+            margin: auto;
+        }
+
+        header h1 {
+            font-size: 28px;
+            letter-spacing: 2px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 16px;
+            transition: color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            color: #e74c3c;
+        }
+
+        /* Hero Section */
+        #hero {
+            background: linear-gradient(rgba(44, 62, 80, 0.8), rgba(44, 62, 80, 0.8)), url('https://source.unsplash.com/1600x900/?technology,code') no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #fff;
+            padding: 0 20px;
+        }
+
+        #hero h2 {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        #hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+            max-width: 600px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #e74c3c;
+            color: #fff;
+            padding: 15px 30px;
+            text-decoration: none;
+            font-size: 18px;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background: #c0392b;
+        }
+
+        /* Features Section */
+        #features {
+            padding: 60px 0;
+            background: #fff;
+            text-align: center;
+        }
+
+        #features h2 {
+            margin-bottom: 40px;
+            font-size: 36px;
+            color: #2c3e50;
+        }
+
+        .feature-grid {
+            display: flex;
+            justify-content: space-around;
+            width: 80%;
+            margin: auto;
+            flex-wrap: wrap;
+        }
+
+        .feature-box {
+            background: #ecf0f1;
+            padding: 30px;
+            width: 30%;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+            transition: transform 0.3s;
+        }
+
+        .feature-box:hover {
+            transform: translateY(-10px);
+        }
+
+        .feature-box h3 {
+            margin-bottom: 15px;
+            color: #e74c3c;
+        }
+
+        /* Contact Section */
+        #contact {
+            padding: 60px 0;
+            background: #34495e;
+            color: #fff;
+            text-align: center;
+        }
+
+        #contact form {
+            width: 50%;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+        }
+
+        #contact input, #contact textarea {
+            padding: 15px;
+            margin-bottom: 15px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        #contact button {
+            background: #e74c3c;
+            color: #fff;
+            padding: 15px;
+            border: none;
+            font-size: 18px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        #contact button:hover {
+            background: #c0392b;
+        }
+
+        /* Footer */
+        footer {
+            background: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Dharani</h1>
+            <nav>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#features">info</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero">
+        <h2>Welcome to the Future of Coding</h2>
+        <p>This is a completely custom-built HTML & CSS landing page created just for you. Scroll down to see more amazing features!</p>
+        <a href="#features" class="btn">Explore Now</a>
+    </section>
+
+    <section id="features">
+        <h2>Why Choose Us?</h2>
+        <div class="feature-grid">
+            <div class="feature-box">
+                <h3>Fast Performance</h3>
+                <p>Our code is highly optimized to load blazing fast on any device and network.</p>
+            </div>
+            <div class="feature-box">
+                <h3>Responsive Design</h3>
+                <p>Looks perfectly beautiful on mobile phones, tablets, and large desktop screens.</p>
+            </div>
+            <div class="feature-box">
+                <h3>Clean Code</h3>
+                <p>Written with standard HTML5 and CSS3 making it easy to read and modify.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Get In Touch</h2>
+        <p style="margin-bottom: 30px;">Have any questions? Send us a message!</p>
+        <form action="#">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email ID" required>
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; Gemini. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
